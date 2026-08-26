@@ -4,14 +4,18 @@ Software Engineer focused on building efficient systems, robust backend logic, a
 
 ---
 
-### 🇺🇸 English
+# Serafim
 
-**About**
+Software Engineer focused on building efficient systems, robust backend logic, and maintainable code.
+
+---
+
+### About Me
 Software Engineering student dedicated to developing practical tools, core backend infrastructure, and scalable solutions. Constantly working with software architecture, data structures, and open-source projects.
 
-**Technical Skills**
-* Core Languages: Python, C, Java
-* Areas of Interest: Software Architecture, Algorithms, Systems Performance
+### Technical Skills
+- **Core Languages:** Python, C, Java
+- **Areas of Interest:** Software Architecture, Algorithms, Systems Performance
 
 **Contact**
 * LinkedIn: https://linkedin.com/in/jessicasserafim
@@ -19,14 +23,18 @@ Software Engineering student dedicated to developing practical tools, core backe
 
 ---
 
-### 🇧🇷 Português
+# Serafim
 
-**Sobre**
-Estudante de Engenharia de Software dedicado ao desenvolvimento de ferramentas práticas, infraestrutura de backend e soluções escaláveis. Atuando constantemente com arquitetura de software, estruturas de dados e projetos open-source.
+Software Engineer focused on building efficient systems, robust backend logic, and maintainable code.
 
-**Competências Técnicas**
-* Linguagens Principais: Python, C, Java
-* Áreas de Interesse: Arquitetura de Software, Algoritmos, Desempenho de Sistemas
+---
+
+### Sobre Mim
+Estudante de Engenharia de Software dedicado ao desenvolvimento de ferramentas práticas, infraestrutura backend de alto desempenho e soluções escaláveis. Constantemente focado em arquitetura de software, estruturas de dados e projetos open-source.
+
+### Habilidades Técnicas
+- **Linguagens Principais:** Python, C, Java
+- **Áreas de Interesse:** Arquitetura de Software, Algoritmos, Performance de Sistemas
 
 **Contato**
 * LinkedIn: https://linkedin.com/in/jessicasserafim
