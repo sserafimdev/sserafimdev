@@ -1,8 +1,4 @@
-# Serafim
 
-Software Engineer focused on building efficient systems, robust backend logic, and maintainable code.
-
----
 
 # Serafim
 
