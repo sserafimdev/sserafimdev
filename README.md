@@ -1,6 +1,6 @@
 
 
-# Serafim
+
 
 Software Engineer focused on building efficient systems, robust backend logic, and maintainable code.
 
@@ -19,7 +19,7 @@ Software Engineering student dedicated to developing practical tools, core backe
 
 ---
 
-# Serafim
+
 
 Software Engineer focused on building efficient systems, robust backend logic, and maintainable code.
 
